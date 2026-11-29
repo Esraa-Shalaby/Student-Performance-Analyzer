@@ -16,3 +16,6 @@ jobs:
 
       - name: "Listing files after"
         run: ls
+
+      - name: "Docker login"
+        run: docker login --username ${{ secrets.DOCKER_USERNAME }} --password ${{ secrets.DOCKER_PASSWORD }}
