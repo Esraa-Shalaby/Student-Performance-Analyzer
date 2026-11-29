@@ -1,0 +1,17 @@
+STUDENT PERFORMANCE REPORT
+========================================
+Total Students: 6
+Passed Students: 5
+Failed Students: 1
+Success Rate: 83.33%
+Top Student: Sara
+Top Average: 95.0
+
+STUDENT DETAILS
+----------------------------------------
+Ahmed | Average: 85.0 | Status: Pass
+Sara | Average: 95.0 | Status: Pass
+Omar | Average: 55.0 | Status: Pass
+Mona | Average: 85.0 | Status: Pass
+Ali | Average: 45.0 | Status: Fail
+Nour | Average: 91.67 | Status: Pass
