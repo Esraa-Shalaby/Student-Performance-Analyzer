@@ -1,18 +1,18 @@
 on:
-    push:
-        branches:
-            - main
+  push:
+    branches:
+      - main
 
 jobs:
   build:
-      runs-on: ubuntu-latest
+    runs-on: ubuntu-latest
 
-      steps:
-          - name: "listing files before"
-            run: ls
+    steps:
+      - name: "Listing files before"
+        run: ls
 
-            users: actions/checkout@v3
+      - name: "Checkout repository"
+        uses: actions/checkout@v4
 
-          - name: "listing files after"
-            run: ls
-
+      - name: "Listing files after"
+        run: ls
